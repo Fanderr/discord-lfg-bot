@@ -1,0 +1,12 @@
+{
+  "name": "discord_lfg_bot",
+  "version": "1.0.0",
+  "description": "Discord 揪團機器人",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
